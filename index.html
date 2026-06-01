@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inner Warrior Activation — 1-on-1 Accountability Coaching for Busy Professionals 35+</title>
+<meta name="description" content="Inner Warrior Activation. 1-on-1 accountability coaching helping busy professionals 35+ build their dream physique — body recomp, healthy habits, and body confidence.">
+
+<!-- Open Graph (helps link previews + looks legit to verification crawlers) -->
+<meta property="og:title" content="Inner Warrior Activation">
+<meta property="og:description" content="1-on-1 accountability coaching for busy professionals 35+ — body recomp, healthy habits, body confidence.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://innerwarrioractivation.com">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#14172b;
+    --ink-2:#1c2042;
+    --paper:#fbf8f2;
+    --cream:#f3ede1;
+    --line:#e3dccd;
+    --accent:#14172b;
+    --accent-deep:#14172b;
+    --text:#222433;
+    --muted:#6b6e80;
+    --muted-on-dark:#a7abc4;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Hanken Grotesk',sans-serif;
+    color:var(--text);
+    background:var(--paper);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;line-height:1.08;letter-spacing:-0.01em;}
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(20,23,43,0.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;}
+  .brand{display:flex;align-items:center;gap:13px;color:#fff;text-decoration:none;}
+  .badge{
+    width:38px;height:38px;border-radius:50%;
+    border:1.5px solid rgba(255,255,255,0.55);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Fraunces',serif;font-weight:600;font-size:13px;letter-spacing:1px;color:#fff;
+  }
+  .brand b{font-family:'Fraunces',serif;font-weight:500;font-size:18px;letter-spacing:0.2px;}
+  .nav-links{display:flex;align-items:center;gap:30px;}
+  .nav-links a{color:var(--muted-on-dark);text-decoration:none;font-size:14.5px;font-weight:500;transition:color .2s;}
+  .nav-links a:hover{color:#fff;}
+  .btn{
+    display:inline-block;font-weight:600;font-size:14.5px;letter-spacing:0.2px;
+    padding:11px 22px;border-radius:999px;text-decoration:none;
+    background:var(--ink);color:var(--paper);border:1px solid var(--ink);
+    transition:transform .18s ease, background .2s ease, color .2s ease;
+    white-space:nowrap;
+  }
+  .btn:hover{background:var(--ink-2);border-color:var(--ink-2);transform:translateY(-1px);color:#fff;}
+  /* buttons sitting on a dark background: white with navy text so they pop */
+  .btn.light{background:#fff;color:var(--ink);border-color:#fff;}
+  .btn.light:hover{background:var(--cream);color:var(--ink);border-color:var(--cream);}
+  .btn.big{padding:15px 30px;font-size:16px;}
+  .nav-links .btn{background:#fff;color:var(--ink);border-color:#fff;font-weight:700;}
+  .nav-links .btn:hover{background:var(--paper);color:var(--ink);border-color:var(--paper);}
+  @media(max-width:760px){.nav-links a:not(.btn){display:none;}}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:88px 0 76px;position:relative;}
+  .hero:before{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      radial-gradient(1100px 460px at 78% -8%, rgba(20,23,43,0.06), transparent 60%),
+      radial-gradient(800px 500px at 0% 12%, rgba(20,23,43,0.05), transparent 55%);
+  }
+  .eyebrow{
+    display:inline-block;font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;
+    color:var(--accent-deep);margin-bottom:22px;
+  }
+  .hero h1{font-size:clamp(2.5rem,5.6vw,4.3rem);max-width:14ch;margin-bottom:24px;}
+  .hero h1 em{font-style:italic;color:var(--accent-deep);}
+  .lede{font-size:clamp(1.05rem,1.6vw,1.28rem);color:var(--muted);max-width:54ch;margin-bottom:30px;}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px;}
+  .chip{
+    font-size:13.5px;font-weight:600;letter-spacing:0.02em;
+    padding:8px 16px;border-radius:999px;
+    background:var(--cream);border:1px solid var(--line);color:var(--ink-2);
+  }
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;}
+  .ghost{text-decoration:none;font-weight:600;font-size:15px;color:var(--ink-2);border-bottom:2px solid var(--accent);padding-bottom:2px;}
+
+  /* image frames */
+  .frame{
+    position:relative;border-radius:18px;overflow:hidden;
+    background:linear-gradient(150deg,var(--ink) 0%,var(--ink-2) 100%);
+    aspect-ratio:16/10;box-shadow:0 30px 60px -32px rgba(20,23,43,0.5);
+  }
+  .frame img{width:100%;height:100%;object-fit:cover;}
+  .frame .ph{
+    position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:10px;color:rgba(255,255,255,0.55);font-size:13px;text-align:center;padding:24px;
+  }
+  .frame .ph .badge{width:52px;height:52px;font-size:16px;}
+  .frame-hero{aspect-ratio:4/5;}
+  .frame-hero img{object-position:center 20%;}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items:center;}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px;}.hero{padding:60px 0 56px;}}
+
+  /* ---------- Sections ---------- */
+  section{padding:92px 0;}
+  .sec-label{font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent-deep);margin-bottom:16px;}
+  .story{background:var(--cream);}
+  .story-grid{display:grid;grid-template-columns:0.92fr 1.08fr;gap:56px;align-items:center;}
+  .story-grid .frame{aspect-ratio:4/5;}
+  .story h2{font-size:clamp(2rem,3.6vw,2.9rem);margin-bottom:24px;max-width:16ch;}
+  .story p{color:#444658;margin-bottom:16px;font-size:1.05rem;max-width:52ch;}
+  @media(max-width:900px){.story-grid{grid-template-columns:1fr;gap:36px;}.story-grid .frame{order:-1;aspect-ratio:16/11;}}
+
+  /* offer (dark) */
+  .offer{background:var(--ink);color:#fff;}
+  .offer h2{font-size:clamp(2rem,3.6vw,2.9rem);color:#fff;margin-bottom:18px;max-width:18ch;}
+  .offer .intro{color:var(--muted-on-dark);font-size:1.12rem;max-width:58ch;margin-bottom:48px;}
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;}
+  .svc{
+    border:1px solid rgba(255,255,255,0.12);border-radius:16px;padding:30px 26px;
+    background:rgba(255,255,255,0.03);transition:transform .22s ease,border-color .22s ease,background .22s ease;
+  }
+  .svc:hover{transform:translateY(-4px);border-color:rgba(255,255,255,0.5);background:rgba(255,255,255,0.06);}
+  .svc.lead{border-color:rgba(255,255,255,0.6);background:rgba(255,255,255,0.08);}
+  .svc .tag{font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--paper);margin-bottom:14px;display:block;opacity:0.7;}
+  .svc h3{font-size:1.28rem;color:#fff;margin-bottom:8px;font-weight:500;}
+  .svc p{color:var(--muted-on-dark);font-size:0.98rem;line-height:1.55;}
+  .offer .note{margin-top:40px;font-family:'Fraunces',serif;font-style:italic;font-size:1.3rem;color:#fff;}
+
+  /* you / cta band */
+  .you{background:var(--paper);}
+  .you-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+  .you h2{font-size:clamp(2rem,3.6vw,2.9rem);margin-bottom:22px;max-width:14ch;}
+  .you p{color:#444658;font-size:1.05rem;margin-bottom:16px;max-width:50ch;}
+  @media(max-width:840px){.you-grid{grid-template-columns:1fr;gap:32px;}}
+
+  /* contact + book */
+  .contact{background:var(--cream);}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:38px 34px;}
+  .card h3{font-size:1.5rem;margin-bottom:22px;}
+  .detail{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);font-size:1rem;}
+  .detail:last-child{border-bottom:none;}
+  .detail span{color:var(--muted);font-weight:500;}
+  .detail a,.detail b{color:var(--ink-2);font-weight:600;text-decoration:none;word-break:break-word;text-align:right;}
+  .detail a:hover{color:var(--accent-deep);}
+  .book-card{display:flex;flex-direction:column;justify-content:center;background:var(--ink);color:#fff;}
+  .book-card h3{color:#fff;}
+  .book-card p{color:var(--muted-on-dark);margin-bottom:26px;font-size:1.05rem;}
+  @media(max-width:840px){.contact-grid{grid-template-columns:1fr;gap:24px;}}
+
+  /* refund */
+  .refund{background:var(--paper);}
+  .refund .inner{max-width:760px;}
+  .refund h2{font-size:1.9rem;margin-bottom:24px;}
+  .refund p{color:#444658;margin-bottom:16px;font-size:1.02rem;}
+
+  /* footer */
+  footer{background:var(--ink);color:var(--muted-on-dark);padding:54px 0 46px;}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;}
+  .foot .brand b{color:#fff;}
+  .foot small{font-size:13px;color:var(--muted-on-dark);}
+
+  /* reveal animation */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;}
+  .reveal.in{opacity:1;transform:none;}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="badge">IWA</span>
+      <b>Inner Warrior Activation</b>
+    </a>
+    <nav class="nav-links">
+      <a href="#story">My story</a>
+      <a href="#coaching">Coaching</a>
+      <a href="#contact">Contact</a>
+      <!-- TODO: replace with your NEW Calendly link -->
+      <a class="btn" href="https://calendly.com/tanaa/coffeewithtanaa">Book a call</a>
+    </nav>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow reveal">1-on-1 accountability coaching · 35+</span>
+      <h1 class="reveal">I help busy professionals build their <em>dream physique</em>.</h1>
+      <p class="lede reveal">I'm Tanaa. I coach busy professional men and women 35+ to transform their health and body — so they can perform at their highest level and feel more confident in their own skin.</p>
+      <div class="chips reveal">
+        <span class="chip">Body recomp</span>
+        <span class="chip">Building healthy habits</span>
+        <span class="chip">Building body confidence</span>
+      </div>
+      <div class="hero-cta reveal">
+        <!-- TODO: replace with your NEW Calendly link -->
+        <a class="btn big" href="https://calendly.com/tanaa/coffeewithtanaa">Book a free strategy call</a>
+        <a class="ghost" href="mailto:tanaa.maul@gmail.com?subject=Brochure%20Request">Request Brochure →</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="frame frame-hero">
+        <!-- Hero: city walk photo -->
+        <img src="images/hero.jpg" alt="Tanaa walking through the city at golden hour" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="ph" style="display:none;">
+          <span class="badge">IWA</span>
+          Add your photo at <code style="color:var(--paper)">images/hero.jpg</code>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STORY ===================== -->
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div class="reveal">
+      <div class="frame">
+        <!-- Story: Bali photo -->
+        <img src="images/story.jpg" alt="Tanaa in Bali" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="ph" style="display:none;">
+          <span class="badge">IWA</span>
+          Add your portrait at <code style="color:var(--paper)">images/story.jpg</code>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="sec-label">My story</p>
+      <h2>From a desk in tech to coaching, full-time.</h2>
+      <p>During the pandemic, I left behind my desk, my old city life, and my career in tech — and moved to Bali to rebuild from the ground up.</p>
+      <p>What started as a personal mission to get fitter, stronger, and sharper turned into something much bigger: helping other people do the same.</p>
+      <p>Today, I coach busy professionals 35+ to build their dream physique and optimise their body, mind, and performance through smart training, nutrition, and habit-based coaching. If you're ready to become the person your family, business, and mission need — you're in the right place.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== OFFER ===================== -->
+<section class="offer" id="coaching">
+  <div class="wrap">
+    <p class="sec-label reveal" style="color:var(--paper);opacity:0.7">What I offer</p>
+    <h2 class="reveal">Coaching built around your real life — not a 12-week template.</h2>
+    <p class="intro reveal">I coach busy professionals 35+ to reclaim their health, build a strong, lean physique, and create a high-performance lifestyle that actually lasts.</p>
+    <div class="services">
+      <div class="svc lead reveal">
+        <span class="tag">The core · my USP</span>
+        <h3>1-on-1 accountability coaching</h3>
+        <p>Personal, ongoing accountability — the difference between knowing what to do and actually doing it. This is the heart of everything.</p>
+      </div>
+      <div class="svc reveal">
+        <span class="tag">Transform</span>
+        <h3>Body recomposition</h3>
+        <p>Build a leaner, stronger body — losing fat and building muscle in a way that fits a demanding schedule.</p>
+      </div>
+      <div class="svc reveal">
+        <span class="tag">Fuel</span>
+        <h3>Nutrition &amp; habit protocols</h3>
+        <p>Personalised nutrition and habit systems designed around how you actually live, travel, and work.</p>
+      </div>
+      <div class="svc reveal">
+        <span class="tag">Train</span>
+        <h3>Training &amp; movement</h3>
+        <p>Intelligent, time-efficient training and movement programming that delivers results without taking over your week.</p>
+      </div>
+      <div class="svc reveal">
+        <span class="tag">Sustain</span>
+        <h3>Lifestyle design</h3>
+        <p>Structure for energy, focus, and long-term confidence — so the results stick long after we stop working together.</p>
+      </div>
+    </div>
+    <p class="note reveal">This isn't a quick fix. It's a full-system upgrade — built around you.</p>
+  </div>
+</section>
+
+<!-- ===================== YOU ===================== -->
+<section class="you">
+  <div class="wrap you-grid">
+    <div class="reveal">
+      <p class="sec-label">Let's talk about you</p>
+      <h2>Ready to feel strong, sharp, and confident again?</h2>
+    </div>
+    <div class="reveal">
+      <p>I help busy professionals upgrade their health, mindset, and lifestyle — so they can lead with clarity, energy, and purpose.</p>
+      <p>Formerly a UX/UI designer, I now coach professionals 35+ to reclaim their physical and mental edge through smart training, nutrition, performance habits, and personalised 1-on-1 coaching. Whether it's body composition, energy, or focus, I guide you step-by-step to become the person your family, business, and mission need you to be.</p>
+      <p>My approach combines real accountability with proven methods across nutrition, training, and behaviour change.</p>
+      <div class="hero-cta" style="margin-top:24px;">
+        <!-- TODO: replace with your NEW Calendly link -->
+        <a class="btn big" href="https://calendly.com/tanaa/coffeewithtanaa">Book a free strategy call</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT + BOOK ===================== -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="card reveal">
+      <h3>Contact details</h3>
+      <div class="detail"><span>UK</span><a href="tel:+447809603527">+44 7809 603527</a></div>
+      <div class="detail"><span>Barbados</span><a href="tel:+12462440176">+1 246 244 0176</a></div>
+      <div class="detail"><span>Email</span><a href="mailto:tanaa.maul@gmail.com">tanaa.maul@gmail.com</a></div>
+      <!-- TODO: replace with your NEW Instagram handle/URL -->
+      <div class="detail"><span>Instagram</span><a href="https://www.instagram.com/tanaabuilds/" target="_blank" rel="noopener">@tanaabuilds</a></div>
+    </div>
+    <div class="card book-card reveal">
+      <h3>Book a call</h3>
+      <p>Not sure if this is right for you? Book a free strategy call and let's figure it out together — no pressure.</p>
+      <!-- TODO: replace with your NEW Calendly link -->
+      <a class="btn big light" href="https://calendly.com/tanaa/coffeewithtanaa" style="align-self:flex-start;">Book a free strategy call</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== REFUND ===================== -->
+<section class="refund">
+  <div class="wrap">
+    <div class="inner reveal">
+      <p class="sec-label">Policies</p>
+      <h2>Refund &amp; cancellation policy</h2>
+      <p>Because coaching is a time-based, service-driven offering, all sales are final once the program begins.</p>
+      <p>However, if you need to cancel before your first session or call, please email <a href="mailto:tanaa.maul@gmail.com" style="color:var(--accent-deep);font-weight:600;">tanaa.maul@gmail.com</a> within 48 hours of purchase to request a full refund.</p>
+      <p>No refunds will be issued after services have been rendered or once the program has started.</p>
+      <p>If you're unsure whether this coaching is right for you, please book a free strategy call first.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap foot">
+    <div class="brand">
+      <span class="badge">IWA</span>
+      <b>Inner Warrior Activation</b>
+    </div>
+    <small>&copy; <span id="yr"></span> Inner Warrior Activation. All rights reserved.</small>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // staggered hero reveal on load
+  window.addEventListener('load', () => {
+    document.querySelectorAll('.hero .reveal').forEach((el, i) => {
+      setTimeout(() => el.classList.add('in'), 90 * i);
+    });
+  });
+
+  // scroll reveal for everything else
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal:not(.hero .reveal)').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
